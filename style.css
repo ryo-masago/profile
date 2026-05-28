@@ -1,0 +1,107 @@
+h1, h2, h3, p {
+  font-family: "Akt", sans-serif;
+}
+
+body{
+  font-family: "Akt", sans-serif;
+  font-weight: 100;
+  background-color: rgb(25, 69, 83);
+  color: black;
+  font-size: 14px;
+  text-align: center;
+}
+
+.container{
+  width: 700px;
+  margin: 30px auto;
+}
+
+.white-card{
+  font-size: 14px;
+  background-color: rgb(249, 254, 255);
+  box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  margin: 20px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.img-circle{
+  width: 200px;
+  height: 200px;
+  border: 1px solid;
+  border-color: black;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.btn-navy{
+  background-color: rgb(45, 60, 80);
+  border: black 1px solid;
+  color: white;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+}
+
+.btn-navy:hover{
+  background-color: rgb(99, 109, 131);
+}
+
+.img-place{
+  width: 450px;
+  height: 300px;
+  border: 1px solid;
+  border-color: black;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.split-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.left-side, .right-side{
+  width: 50%;
+}
+
+.img-sports{
+  width: 250px;
+  height: 200px;
+  border: 1px solid;
+  border-color: black;
+  border-radius: 10%;
+  object-fit: cover;
+  margin: 0 auto;
+  transition: transform 0.4s ease;
+}
+
+.img-sports:hover{
+  transform: scale(1.08);
+}
+
+.list-inline{
+  font-size: 40px;
+  padding: 0px;
+}
+
+.list-inline > li{
+  display: inline;
+}
+
+i {
+  color: rgb(45, 60, 80);
+  font-size: 100px;
+  margin: 30px;
+  transition: transform 0.4s ease;
+}
+
+i:hover{
+  color: rgb(99, 109, 131);
+  transform: scale(1.08);
+}
